@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-26",
  "plugins": [
   {
    "id": "logseq-journals-calendar",
@@ -3467,8 +3467,8 @@
    "title": "Kindle Highlights Import",
    "description": "Import Highlights from kindle exported Highlights file.",
    "repo": "nicdun/logseq-kindle-import",
-   "tag": "v1.4.0",
-   "date": "2025-08-30",
+   "tag": "v1.4.2",
+   "date": "2026-12-24",
    "downloads": 2273,
    "theme": false,
    "db_only": false,
@@ -8627,8 +8627,8 @@
    "title": "RichTextEditor",
    "description": "A rich text editor.",
    "repo": "jarraytan/logseq-rich-text-editor-plugin",
-   "tag": "v1.1.8",
-   "date": "2026-12-08",
+   "tag": "v1.1.17",
+   "date": "2026-12-22",
    "downloads": 150,
    "theme": false,
    "db_only": false,
@@ -10953,6 +10953,26 @@
    "problem": null
   },
   {
+   "id": "logseq-lecturer",
+   "title": "Lecturer",
+   "description": "Write lectures and slides in a Logseq DB graph. Use the separate Logseq Lecturer desktop app to generate interactive HTML slides and PDF handouts.",
+   "repo": "secondbrain-tools/logseq-lecturer",
+   "tag": "v0.10.0",
+   "date": "2026-12-19",
+   "downloads": 27,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": true,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "logseq-plus-minus-next",
    "title": "Plus Minus Next",
    "description": "A three-column Plus / Minus / Next reflection board for Logseq",
@@ -11427,6 +11447,26 @@
    "problem": null
   },
   {
+   "id": "logseq-property-visibility",
+   "title": "Property Visibility",
+   "description": "Show, hide, or reveal selected properties on hover in Logseq DB.",
+   "repo": "ehehela/logseq-property-visibility",
+   "tag": "v0.1.1",
+   "date": "2026-12-21",
+   "downloads": 8,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": true,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "aktar",
    "title": "Aktar",
    "description": "Paste or drop files into a block and get links from your own S3, Cloudflare R2 or Backblaze B2 bucket. Location removed from photos, destinations from the Aktar apps.",
@@ -11482,6 +11522,26 @@
     "fields": [],
     "methods": [],
     "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "logseq-db-web-archive-viewer",
+   "title": "Web Archive Viewer",
+   "description": "Read and annotate native HTML and MHTML assets in Logseq DB graphs.",
+   "repo": "ehehela/logseq-db-web-archive-viewer",
+   "tag": "v1.0.1",
+   "date": "2026-12-21",
+   "downloads": 6,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": true,
     "refuses": false
    },
    "problem": null
@@ -11587,6 +11647,26 @@
    "problem": null
   },
   {
+   "id": "logseq-charspacing",
+   "title": "Char Spacing Rev",
+   "description": "Add space between Chinese and ASCII characters to make document look nicer.",
+   "repo": "ehehela/logseq-plugin-charspacing",
+   "tag": "v1.6.0",
+   "date": "2026-12-21",
+   "downloads": 4,
+   "theme": false,
+   "db_only": false,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "logseq-collapsed-block-indicator",
    "title": "Collapsed Block Indicator",
    "description": "Always show the fold arrow on collapsed blocks, not only on hover. Colored with your accent color, a custom color, or no color.",
@@ -11609,7 +11689,7 @@
   {
    "id": "logseq-inkwell-companion",
    "title": "Inkwell Companion",
-   "description": "Fixes for Logseq DB graphs that CSS alone can't make: export tag and query tables to CSV or JSON, fit embedded tweets. Each fix has its own switch. Works with any theme.",
+   "description": "Fixes for Logseq DB graphs that CSS alone can't make: export tag, All pages and query tables to CSV or JSON, fit embedded tweets. Each fix has its own switch. Works with any theme.",
    "repo": "hdansou/logseq-inkwell-companion",
    "tag": "v0.2.0",
    "date": "2026-12-19",
@@ -11824,6 +11904,26 @@
      "journal?",
      "original-name"
     ],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "logseq-open-in-sumi",
+   "title": "Open in Sumi",
+   "description": "Open the current page or today's journal in Sumi, a native outliner for Mac, iPhone and iPad that works on your Logseq Markdown graph. Sumi is a separate paid app with a 14-day free trial.",
+   "repo": "bmikaili/logseq-open-in-sumi",
+   "tag": "v1.0.3",
+   "date": "2026-12-24",
+   "downloads": 3,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unsupported",
+   "found": {
+    "conditions": [],
+    "fields": [],
     "methods": [],
     "aware": false,
     "refuses": false
@@ -12272,6 +12372,26 @@
    "problem": null
   },
   {
+   "id": "logseq-text-replacement",
+   "title": "Text Replacement",
+   "description": "Replace text as you type with configurable rules.",
+   "repo": "ehehela/logseq-plugin-text-replacement",
+   "tag": "v0.1.0",
+   "date": "2026-12-21",
+   "downloads": 2,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": true,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "plant-doctor-care-notes",
    "title": "Plant Doctor Care Notes",
    "description": "Insert local plant care checklists and daily houseplant tips into your notes.",
@@ -12282,6 +12402,26 @@
    "theme": false,
    "db_only": false,
    "verdict": "unsupported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "slashtype-logseq",
+   "title": "Slashtype",
+   "description": "Expand /keyword text snippets in Logseq blocks and optionally sync one library across desktop, browser, and editors.",
+   "repo": "founden-bot/slashtype-logseq",
+   "tag": "v1.0.0",
+   "date": "2026-12-24",
+   "downloads": 2,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unknown",
    "found": {
     "conditions": [],
     "fields": [],

@@ -108,7 +108,20 @@ function show(){
   const no=names.filter(x=>!found.has(x));
   missing.textContent=no.length?'Not found in the marketplace: '+no.join(', '):'';
 }
-for(const x of [q,v,list,recent])x.addEventListener('input',show);
+const params=new URLSearchParams(location.search);
+q.value=params.get('q')||'';
+if([...v.options].some(o=>o.value===params.get('v')))v.value=params.get('v');
+recent.checked=params.get('recent')==='1';
+function share(){
+  show();
+  const url=new URL(location.href);
+  for(const [name,value] of [['q',q.value],['v',v.value],['recent',recent.checked?'1':'']]){
+    if(value)url.searchParams.set(name,value);else url.searchParams.delete(name);
+  }
+  if(url.href!==location.href)history.replaceState(history.state,'',url);
+}
+for(const x of [q,v,recent])x.addEventListener('input',share);
+list.addEventListener('input',show);
 document.querySelector('form').addEventListener('submit',x=>x.preventDefault());
 show();
 """

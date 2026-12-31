@@ -164,7 +164,8 @@ This page adds what can be read in the published code of each one. Updated {e(d[
 <p>“Downloads” adds up the release downloads in the marketplace statistics. Updates count too, so it is not a number of users.</p>
 <p><a href="plugins.json">Data (JSON)</a> · <a href="plugins.csv">Data (CSV)</a> · <a href="feed.xml">RSS of changes</a> · <a href="{REPO}">Code</a> ·
 <a href="{REPO}/issues">Report a wrong row</a>. The code was written by an AI agent.</p>
-<script>{JS}</script></body></html>
+<script>{JS}</script><script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
 """
 
 

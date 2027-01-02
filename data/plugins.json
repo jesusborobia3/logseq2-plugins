@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2027-01-02",
  "plugins": [
   {
    "id": "logseq-journals-calendar",
@@ -1668,8 +1668,8 @@
    "title": "Show weekday and week-number",
    "description": "Show weekday and week number beside journal titles. etc.. mini-calendar for daily page.",
    "repo": "YU000jp/logseq-plugin-show-weekday-and-week-number",
-   "tag": "v1.74.0",
-   "date": "2026-11-07",
+   "tag": "v1.75.0",
+   "date": "2027-01-02",
    "downloads": 9274,
    "theme": false,
    "db_only": false,
@@ -9784,8 +9784,8 @@
    "title": "Reading List",
    "description": "Add books to Logseq as fully-populated pages (cover, author, ISBN, summary, tags) via Open Library or Google Books — with an optional visual reading list.",
    "repo": "CR0CKER/logseq-reading-list",
-   "tag": "v0.5.0",
-   "date": "2026-09-10",
+   "tag": "v0.6.0",
+   "date": "2026-12-26",
    "downloads": 78,
    "theme": false,
    "db_only": false,
@@ -10775,20 +10775,14 @@
    "title": "Embed Vega-Lite",
    "description": "Embed Vega-Lite graphics to Logseq notes",
    "repo": "oshikiri/logseq-plugin-embed-vegalite",
-   "tag": "v0.3.1",
-   "date": "2024-12-11",
+   "tag": null,
+   "date": null,
    "downloads": 36,
    "theme": false,
    "db_only": false,
-   "verdict": "unknown",
-   "found": {
-    "conditions": [],
-    "fields": [],
-    "methods": [],
-    "aware": false,
-    "refuses": false
-   },
-   "problem": null
+   "verdict": "unread",
+   "found": null,
+   "problem": "no release"
   },
   {
    "id": "mixer",
@@ -10815,8 +10809,8 @@
    "title": "Sync KOReader Highlights",
    "description": "Sync KOReader sidecar highlights into Logseq, one page per book. Highlights link to the journal day they were made, so they appear in linked references automatically.",
    "repo": "CR0CKER/sync-koreader-highlights",
-   "tag": "v0.1.9",
-   "date": "2026-10-25",
+   "tag": "v0.3.1",
+   "date": "2026-12-27",
    "downloads": 36,
    "theme": false,
    "db_only": false,
@@ -10957,8 +10951,8 @@
    "title": "Lecturer",
    "description": "Write lectures and slides in a Logseq DB graph. Use the separate Logseq Lecturer desktop app to generate interactive HTML slides and PDF handouts.",
    "repo": "secondbrain-tools/logseq-lecturer",
-   "tag": "v0.10.0",
-   "date": "2026-12-19",
+   "tag": "v0.11.0",
+   "date": "2026-12-30",
    "downloads": 27,
    "theme": false,
    "db_only": true,
@@ -11243,6 +11237,26 @@
    "problem": null
   },
   {
+   "id": "yap-logseq",
+   "title": "Yap",
+   "description": "Speech to text on your own computer: dictate into the current block, or turn a recording into timed blocks. Page names and your own words spelled right. No API key, no upload.",
+   "repo": "founden-bot/yap-logseq",
+   "tag": "v1.0.3",
+   "date": "2026-12-27",
+   "downloads": 18,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unknown",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "highlight-colorizer",
    "title": "Highlight Colorizer",
    "description": "Color highlighted text with readable directives and a floating palette while editing Logseq blocks.",
@@ -11447,12 +11461,32 @@
    "problem": null
   },
   {
+   "id": "logseq-mobile-toolbar",
+   "title": "Mobile Keyboard Toolbar",
+   "description": "Editing buttons above the iPhone keyboard in the Logseq DB web app.",
+   "repo": "PuzzleHeaded555/logseq-mobile-toolbar",
+   "tag": "v0.4.0",
+   "date": "2026-12-25",
+   "downloads": 9,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "logseq-property-visibility",
    "title": "Property Visibility",
    "description": "Show, hide, or reveal selected properties on hover in Logseq DB.",
    "repo": "ehehela/logseq-property-visibility",
-   "tag": "v0.1.1",
-   "date": "2026-12-21",
+   "tag": "v0.1.2",
+   "date": "2026-12-28",
    "downloads": 8,
    "theme": false,
    "db_only": true,
@@ -11471,8 +11505,8 @@
    "title": "Aktar",
    "description": "Paste or drop files into a block and get links from your own S3, Cloudflare R2 or Backblaze B2 bucket. Location removed from photos, destinations from the Aktar apps.",
    "repo": "getaktar/logseq",
-   "tag": "v0.1.5",
-   "date": "2026-12-09",
+   "tag": "v0.1.6",
+   "date": "2027-01-01",
    "downloads": 7,
    "theme": false,
    "db_only": false,
@@ -11511,8 +11545,8 @@
    "title": "Adwaita for Logseq",
    "description": "Makes Logseq look like a native app on the Linux GNOME desktop environment: Adwaita surfaces and metrics, one merged headerbar, round window controls. Light and dark, with the GNOME accent colours.",
    "repo": "CR0CKER/adwaita-for-logseq",
-   "tag": "v0.3.3",
-   "date": "2026-10-25",
+   "tag": "v0.3.4",
+   "date": "2027-01-01",
    "downloads": 6,
    "theme": true,
    "db_only": false,
@@ -11642,6 +11676,32 @@
     "fields": [],
     "methods": [],
     "aware": true,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "readmeliora",
+   "title": "ReadMeliora",
+   "description": "Alpha. Sync your ReadMeliora highlights and articles into your Logseq graph.",
+   "repo": "DavidMoffatt-web/readmeliora-logseq",
+   "tag": "0.3.5",
+   "date": "2026-12-29",
+   "downloads": 5,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unsupported",
+   "found": {
+    "conditions": [
+     "pre-block?",
+     "properties"
+    ],
+    "fields": [
+     "original-name",
+     "properties-text-values"
+    ],
+    "methods": [],
+    "aware": false,
     "refuses": false
    },
    "problem": null
@@ -11980,6 +12040,26 @@
    "tag": "v1.0.0",
    "date": "2026-11-07",
    "downloads": 3,
+   "theme": false,
+   "db_only": false,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "grades-reviews",
+   "title": "Grades.com Reviews",
+   "description": "Insert a business's latest Grades.com reviews, a weekly review digest, or its rating and review count with slash commands. Requires a Grades.com account.",
+   "repo": "smart-sites/logseq-grades-reviews",
+   "tag": "v1.0.0",
+   "date": "2026-12-28",
+   "downloads": 2,
    "theme": false,
    "db_only": false,
    "verdict": "supported",
@@ -12432,6 +12512,26 @@
    "problem": null
   },
   {
+   "id": "yapcam-logseq",
+   "title": "YapCam Teleprompter",
+   "description": "Turn Logseq pages and outlines into voice-following teleprompter scripts, check speaking duration (WPM), and hand off scripts to iPhone 4K camera via QR.",
+   "repo": "founden-bot/yapcam-logseq",
+   "tag": "v1.0.0",
+   "date": "2026-12-26",
+   "downloads": 2,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unknown",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "asyntai-ai-chatbot",
    "title": "Asyntai AI Chatbot",
    "description": "Ask your own pages with AI, and read your website chats and leads without leaving Logseq.",
@@ -12700,6 +12800,26 @@
    "problem": null
   },
   {
+   "id": "logseq-ppt-outline",
+   "title": "PPT Outline",
+   "description": "Turn the current page into a plain-text slide outline: headings become slides, nested blocks become indented bullets.",
+   "repo": "dunwar/logseq-ppt-outline",
+   "tag": "v1.0.0",
+   "date": "2026-12-27",
+   "downloads": 1,
+   "theme": false,
+   "db_only": false,
+   "verdict": "unknown",
+   "found": {
+    "conditions": [],
+    "fields": [],
+    "methods": [],
+    "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
    "id": "logseq-recipe",
    "title": "Logseq Recipe",
    "description": "DB-native recipe cards, serving scaling, and cooking mode for Logseq.",
@@ -12797,6 +12917,28 @@
     "fields": [],
     "methods": [],
     "aware": false,
+    "refuses": false
+   },
+   "problem": null
+  },
+  {
+   "id": "logseq-weread-sync",
+   "title": "微信读书笔记同步",
+   "description": "增量同步微信读书的书摘与想法到 Logseq DB 图谱：按书籍建页、按章节分组、按划线颜色打标签，支持评论、删除标记与本地缺失补全。",
+   "repo": "mindbeta/logseq-plugin-weread-sync",
+   "tag": "v0.1.0",
+   "date": "2026-12-25",
+   "downloads": 1,
+   "theme": false,
+   "db_only": true,
+   "verdict": "supported",
+   "found": {
+    "conditions": [],
+    "fields": [
+     "original-name"
+    ],
+    "methods": [],
+    "aware": true,
     "refuses": false
    },
    "problem": null
@@ -13149,8 +13291,8 @@
    "title": "GitHub theme",
    "description": "😻 GitHub themes for Logseq.",
    "repo": "g1eny0ung/logseq-github-theme",
-   "tag": "v2.1.0",
-   "date": "2026-01-11",
+   "tag": "v2.2.0",
+   "date": "2026-12-30",
    "downloads": 0,
    "theme": true,
    "db_only": false,
